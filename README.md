@@ -9,16 +9,16 @@
 ### 右侧悬浮大纲 + 浏览器侧边栏
 进到对话页就能看到提问目录，支持按关键词筛轮次，点一下平滑滚过去高亮定位。浅色深色跟着原网页走，抽屉用 Shadow DOM 隔离开，不会把原网站排版搞乱。
 
-![DeepSeek 网页版右侧悬浮大纲与侧边栏](1/1.png)
+![DeepSeek 网页版右侧悬浮大纲与侧边栏](https://cdn.jsdelivr.net/gh/yangshule/ai-chat-archiver@main/1/1.png)
 
 ### 单对话导出：6 种格式 + 深度思考随便控
 不只是 `.md` —— 你想要 Word、想留一份像网页版气泡一样的矢量 PDF、想生成发朋友圈不截断的长图，或者单文件离线 HTML / JSON，都在一个面板里切。
 
 <table>
   <tr>
-    <td align="center" width="34%"><img src="1/2.png" alt="导出面板" width="260" /><br/><sub>导出面板（含时间戳、隐藏提问、压缩大图）</sub></td>
-    <td align="center" width="33%"><img src="1/3.png" alt="6种导出格式" width="260" /><br/><sub>6 种格式（含网页版气泡 PDF）</sub></td>
-    <td align="center" width="33%"><img src="1/4.png" alt="深度思考导出模式" width="260" /><br/><sub>4 种深度思考处理方式</sub></td>
+    <td align="center" width="34%"><img src="https://cdn.jsdelivr.net/gh/yangshule/ai-chat-archiver@main/1/2.png" alt="导出面板" width="260" /><br/><sub>导出面板（含时间戳、隐藏提问、压缩大图）</sub></td>
+    <td align="center" width="33%"><img src="https://cdn.jsdelivr.net/gh/yangshule/ai-chat-archiver@main/1/3.png" alt="6种导出格式" width="260" /><br/><sub>6 种格式（含网页版气泡 PDF）</sub></td>
+    <td align="center" width="33%"><img src="https://cdn.jsdelivr.net/gh/yangshule/ai-chat-archiver@main/1/4.png" alt="深度思考导出模式" width="260" /><br/><sub>4 种深度思考处理方式</sub></td>
   </tr>
 </table>
 
@@ -27,9 +27,9 @@
 
 <table>
   <tr>
-    <td align="center" width="34%"><img src="1/5.png" alt="批量采集进度" width="260" /><br/><sub>批量读取侧边栏 & 顺序采集进度</sub></td>
-    <td align="center" width="33%"><img src="1/6.png" alt="批量导出格式" width="260" /><br/><sub>汇总 ZIP / 合集 MD / 对话样式 PDF</sub></td>
-    <td align="center" width="33%"><img src="1/7.png" alt="上下文交接" width="260" /><br/><sub>模式 A/B/C 三种跨对话交接方式</sub></td>
+    <td align="center" width="34%"><img src="https://cdn.jsdelivr.net/gh/yangshule/ai-chat-archiver@main/1/5.png" alt="批量采集进度" width="260" /><br/><sub>批量读取侧边栏 & 顺序采集进度</sub></td>
+    <td align="center" width="33%"><img src="https://cdn.jsdelivr.net/gh/yangshule/ai-chat-archiver@main/1/6.png" alt="批量导出格式" width="260" /><br/><sub>汇总 ZIP / 合集 MD / 对话样式 PDF</sub></td>
+    <td align="center" width="33%"><img src="https://cdn.jsdelivr.net/gh/yangshule/ai-chat-archiver@main/1/7.png" alt="上下文交接" width="260" /><br/><sub>模式 A/B/C 三种跨对话交接方式</sub></td>
   </tr>
 </table>
 
