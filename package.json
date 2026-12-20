@@ -1,0 +1,45 @@
+{
+  "name": "ai-chat-archiver",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI 对话管家 - 纯本地运行、免登录、零服务器依赖的国产主流 AI 网页端增强插件",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:edge": "wxt -b edge",
+    "build": "wxt build",
+    "build:edge": "wxt build -b edge",
+    "zip": "wxt zip",
+    "zip:edge": "wxt zip -b edge",
+    "release": "npm run icons && npm run typecheck && npm run build && npm run verify:mv3 && npm run zip && npm run zip:edge",
+    "icons": "node scripts/generate-icons.mjs",
+    "verify:mv3": "node scripts/verify-mv3.mjs",
+    "typecheck": "tsc --noEmit",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "@types/katex": "^0.16.8",
+    "docx": "^9.18.0",
+    "idb": "^8.0.0",
+    "jszip": "^3.10.1",
+    "katex": "^0.19.1",
+    "lucide-react": "^0.460.0",
+    "marked": "^18.4.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "turndown": "^7.2.0",
+    "turndown-plugin-gfm": "^1.0.2"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.280",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/turndown": "^5.0.5",
+    "@wxt-dev/module-react": "^1.1.3",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.6.3",
+    "wxt": "^0.19.17"
+  }
+}
